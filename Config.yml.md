@@ -22,4 +22,4 @@ TURTLE_MASTER: false
 UNCRAFTABLE: false
 WATER: false
 WATER_BREATHING: false
-WEAKNESS: false```
+WEAKNESS: false
